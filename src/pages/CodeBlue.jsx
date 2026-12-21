@@ -502,7 +502,7 @@ function CodeBlueContent() {
             SYSTEM STATUS: OPTIMAL
           </div>
           <div className="cb-hud-text cb-hud-coords">
-            30.7333° N, 76.7794° E
+            23.1285° N, 72.5450° E
           </div>
         </div>
 

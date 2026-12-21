@@ -6,203 +6,225 @@ import Squares from '../components/Backgrounds/Squares/Squares';
 const boardMembers = [
     {
         id: 1,
-        name: "Madhav Maheshwari",
-        role: "Chair",
-        image: "/Board/Madhav Maheshwari.webp",
-        description: "Leading the core committee with a focus on strategic growth and innovation.",
-        socials: {
-            linkedin: "https://www.linkedin.com/in/madhav-maheshwari-aa959225b"
-        }
-    },
-    {
-        id: 2,
-        name: "Himay Shah",
-        role: "Vice Chair",
-        image: "/Board/Himay Shah.webp",
-        description: "Assisting the Chair in strategic operations and organizational development.",
-        socials: {
-            linkedin: "https://www.linkedin.com/in/himay-shah-43484a241"
-        }
-    },
-    {
-        id: 3,
-        name: "Prachit Bhavsar",
-        role: "Executive Chair",
-        image: "/Board/Prachit.webp",
-        description: "Steering executive operations and driving cross-functional coordination for the branch.",
-        socials: {
-            linkedin: "https://www.linkedin.com/in/prachitbhavsar"
-        }
-    },
-    {
-        id: 5,
         name: "Tanay Vora",
-        role: "Joint Secretary",
+        role: "Chairperson",
         image: "/Board/Tanay Vora.webp",
-        description: "Supporting the General Secretary in administrative tasks and communication.",
+        description: "Leading the core executive committee with a focus on strategic growth and innovation.",
         socials: {
             linkedin: "https://www.linkedin.com/in/tanay-vora-04543a288"
         }
     },
     {
-        id: 6,
-        name: "Tanay Parikh",
-        role: "Treasurer",
-        image: "/Board/Tanay Parikh.webp",
-        description: "Managing financial records and ensuring fiscal accountability for the organization.",
+        id: 2,
+        name: "Srishti Asrani",
+        role: "Vice Chairperson",
+        image: "/Board/Srishti Asrani.webp",
+        description: "Assisting the Chairperson in strategic operations and organizational development.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/tanay-m-parikh"
+            linkedin: "https://www.linkedin.com/in/srishti-asrani-75aab1375"
         }
     },
     {
-        id: 7,
-        name: "Dweep Patel",
+        id: 3,
+        name: "Aayushi Dave",
+        role: "General Secretary",
+        image: "/Board/Aayushi Dave.webp",
+        description: "Coordinating branch administration, documentation, and cross-functional communication.",
+        socials: {
+            linkedin: "https://www.linkedin.com/in/aayushi-dave-6338023a3"
+        }
+    },
+    {
+        id: 4,
+        name: "Dhatri Purohit",
+        role: "Joint Secretary",
+        image: "/Board/Dhatri Purohit.webp",
+        description: "Supporting the General Secretary in administrative tasks and branch operations.",
+        socials: {
+            linkedin: "https://www.linkedin.com/in/dhatri-purohit-46a44b308"
+        }
+    },
+    {
+        id: 5,
+        name: "Nakshi Shah",
+        role: "Treasurer",
+        image: "/Board/Nakshi Shah.webp",
+        description: "Managing financial records and ensuring fiscal accountability for the organization.",
+        socials: {
+            linkedin: "https://www.linkedin.com/in/nakshi-shah"
+        }
+    },
+    {
+        id: 6,
+        name: "Manas Rakholia",
         role: "Joint Treasurer",
-        image: "/Board/Dweep Patel.webp",
+        image: "/Board/Manas Rakholia.webp",
         description: "Assisting the Treasurer in financial planning and budget management.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/dweeppatel92"
+            linkedin: "https://www.linkedin.com/in/manasrakholia7/"
+        }
+    }
+];
+
+const excomMembers = [
+    {
+        id: 7,
+        name: "Vansh Shah",
+        role: "Technical Head",
+        image: "/Board/Vansh Shah.webp",
+        description: "Leading the technical strategy and overseeing the development of core infrastructure.",
+        socials: {
+            linkedin: "https://www.linkedin.com/in/vanshshah37/"
         }
     },
     {
         id: 8,
-        name: "Vraj Talati",
+        name: "Khushi Ahir",
         role: "Technical Head",
-        image: "/Board/Vraj Talati.webp",
-        description: "Leading the technical strategy and overseeing the development of core infrastructure.",
+        image: "/Board/Khushi Ahir.webp",
+        description: "Driving technical workshops, engineering initiatives, and project excellence.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/vrajtalati"
+            linkedin: "https://www.linkedin.com/in/khushi-a-a7473a376"
         }
     },
     {
         id: 9,
-        name: "Rudra Patel",
+        name: "Hiya Shah",
         role: "Technical Head",
-        image: "/Board/Rudra Patel.webp",
-        description: "Driving architectural decisions and ensuring technical excellence across projects.",
+        image: "/Board/Hiya Shah.webp",
+        description: "Managing technical teams and implementing scalable technology solutions.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/rudra-patel-045b20335"
+            linkedin: "https://www.linkedin.com/in/hiya-shah-1b7509377"
         }
     },
     {
         id: 10,
-        name: "Dharm Mankad",
-        role: "Technical Head",
-        image: "/Board/Dharm Mankad.webp",
-        description: "Managing technical teams and implementing scalable technology solutions.",
+        name: "Devanshi Panchal",
+        role: "Marketing Head",
+        image: "/Board/Devanshi Panchal.webp",
+        description: "Leading outreach campaigns and expanding the branch's visibility across campus.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/dharmmankad"
+            linkedin: "https://www.linkedin.com/in/devanshi-panchal-88251a207/"
         }
     },
     {
         id: 11,
-        name: "Kashvi Patel",
-        role: "Social Media Head",
-        image: "/Board/Kashvi Patel.webp",
-        description: "Leading social media strategy and enhancing the organization's digital presence.",
+        name: "Kavya Gohil",
+        role: "Marketing Head",
+        image: "/Board/Kavya Gohil.webp",
+        description: "Driving promotional strategy and community engagement for branch events.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/kashvi-patel-74b58b339"
+            linkedin: "https://www.linkedin.com/in/kavya-gohil-00b93138b"
         }
     },
     {
         id: 12,
-        name: "Anany Kelotra",
-        role: "Social Media Head",
-        image: "/Board/Anany Kelotra.webp",
-        description: "Coordinating social media campaigns and engaging with our global community.",
+        name: "Tirth Desai",
+        role: "Sponsorship Head",
+        image: "/Board/Tirth Desai.webp",
+        description: "Building industry partnerships and securing sponsorships for flagship events.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/anany-kelotra-49ab6a237"
+            linkedin: "https://www.linkedin.com/in/tirth-desai-2560273aa"
         }
     },
     {
         id: 13,
-        name: "Prathama Gajjar",
-        role: "Creative Head",
-        image: "/Board/Prathama.webp",
-        description: "Shaping the visual identity and driving creative excellence across all platforms.",
+        name: "Dhyey Garala",
+        role: "Sponsorship Head",
+        image: "/Board/Dhyey Garala.webp",
+        description: "Coordinating corporate collaborations and managing sponsorship workflows.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/prathama-gajjar-523432322"
+            linkedin: "https://www.linkedin.com/in/dhyey-garala-112404323"
         }
     },
     {
         id: 14,
-        name: "Kanak Agarwal",
+        name: "Jinal Patel",
         role: "Creative Head",
-        image: "/Board/Kanak.webp",
-        description: "Leading design innovation and crafting immersive user experiences.",
+        image: "/Board/Jinal Patel.webp",
+        description: "Shaping the visual identity and driving creative excellence across all platforms.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/kanak-agrawal-47411333a"
+            linkedin: "https://www.linkedin.com/in/jinal-patel-8b63783b8"
         }
     },
     {
         id: 15,
-        name: "Vaidehi Vora",
+        name: "Kavya Patel",
         role: "Creative Head",
-        image: "/Board/Vaidehi.webp",
-        description: "Managing creative workflows and ensuring brand consistency in every asset.",
+        image: "/Board/Kavya Patel.webp",
+        description: "Leading design innovation and ensuring brand consistency in every visual asset.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/vaidehi-vora"
+            linkedin: "https://www.linkedin.com/in/kavya-patel-97a218438"
         }
     },
     {
         id: 16,
-        name: "Rishwa Chhaya",
-        role: "Content & Editorial Head",
-        image: "/Board/Rishwa Chhaya.webp",
-        description: "Overseeing content strategy and ensuring editorial excellence across all publications.",
+        name: "Som Patel",
+        role: "Social Media Head",
+        image: "/Board/Som Patel.webp",
+        description: "Leading social media strategy and enhancing the organization's digital presence.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/rishwa-u-chhaya-720401334"
+            linkedin: "https://www.linkedin.com/in/som-patel-9039383a6"
         }
     },
     {
         id: 17,
-        name: "Divy Prajapati",
-        role: "Content & Editorial Head",
-        image: "/Board/Divy Prajapati.webp",
-        description: "Managing editorial workflows and delivering high-quality content for our community.",
+        name: "Pal Shikariya",
+        role: "Social Media Head",
+        image: "/Board/Pal Shikariya.webp",
+        description: "Coordinating social media campaigns and engaging with our student community.",
         socials: {
-            linkedin: "#",
-            email: "mailto:divy@example.com"
+            linkedin: "https://www.linkedin.com/in/pal-shikariya-7620bb2b5"
         }
     },
     {
         id: 18,
-        name: "Angel Shukla",
-        role: "Student Branch Representative",
-        image: "/Board/Angel Shukla.webp",
-        description: "Representing the student branch and fostering engagement between students and the management board.",
+        name: "Priyal Goel",
+        role: "Content Head",
+        image: "/Board/Priyal Goel.webp",
+        description: "Overseeing content strategy and ensuring editorial clarity across publications.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/angel-shukla-145213322"
+            linkedin: "https://www.linkedin.com/in/priyal-goel-4956a2327"
         }
     },
     {
         id: 19,
-        name: "Dev Shah",
-        role: "Student Branch Representative",
-        image: "/Board/Dev Shah.webp",
-        description: "Facilitating communication within the student branch and supporting organizational initiatives.",
+        name: "Bansari Parikh",
+        role: "Content Head",
+        image: "/Board/Bansari Parikh.webp",
+        description: "Crafting compelling narratives and delivering high-quality content for events.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/devshah-ds"
+            linkedin: "https://www.linkedin.com/in/bansari-parikh-97b2701ba"
         }
     },
     {
         id: 20,
-        name: "Lakshya Jain",
-        role: "Membership & Sponsorship Head",
-        image: "/Board/Lakshya Jain.webp",
-        description: "Leading membership development and coordinating sponsorship operations for the organization.",
+        name: "Tarsh Mehta",
+        role: "Photography & Visual Head",
+        image: "/Board/Tarsh Mehta.webp",
+        description: "Capturing key moments and leading visual storytelling across all branch events.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/lakshya-jain-402473369"
+            linkedin: "https://www.linkedin.com/in/tarsh-mehta-9b92a8314"
         }
     },
     {
         id: 21,
-        name: "Malhar S Ugrejeeya",
-        role: "Membership & Sponsorship Head",
-        image: "/Board/Malhar S Ugrejeeya.webp",
-        description: "Driving growth through membership initiatives and optimizing sponsorship workflows.",
+        name: "Prince Patel",
+        role: "Publication Officer",
+        image: "/Board/Prince Patel.webp",
+        description: "Managing official branch publications, reports, and technical newsletters.",
         socials: {
-            linkedin: "https://www.linkedin.com/in/malhar-ugrejeeya-b17b00279"
+            linkedin: "https://www.linkedin.com/in/prince-patel-bab032383"
+        }
+    },
+    {
+        id: 22,
+        name: "Dhruvi Thakkar",
+        role: "IEEE SB Officer",
+        image: "/Board/Dhruvi Thakkar.webp",
+        description: "Supporting IEEE Student Branch governance, compliance, and member coordination.",
+        socials: {
+            linkedin: "https://www.linkedin.com/in/dhruvi-thakkar-522220316"
         }
     }
 ];
@@ -211,17 +233,24 @@ const MemberCard = ({ member }) => {
     const nameParts = member.name.split(' ');
     const firstName = nameParts[0];
     const lastName = nameParts.slice(1).join(' ');
+    const initials = nameParts.map(p => p[0]).join('').slice(0, 2).toUpperCase();
 
     return (
         <div className="brutalist-card group">
             <div className="brutalist-card-inner">
                 {/* Image Section */}
                 <div className="brutalist-img-container">
-                    <img
-                        src={member.image}
-                        alt={member.name}
-                        className="brutalist-img"
-                    />
+                    {member.image ? (
+                        <img
+                            src={member.image}
+                            alt={member.name}
+                            className="brutalist-img"
+                        />
+                    ) : (
+                        <div className="w-full h-full flex items-center justify-center bg-[#111] text-[#5eb8ff] text-5xl font-black tracking-tighter select-none">
+                            {initials}
+                        </div>
+                    )}
                     <div className="brutalist-img-overlay"></div>
                 </div>
 
@@ -242,15 +271,17 @@ const MemberCard = ({ member }) => {
                     </div>
 
                     <div className="brutalist-footer">
-                        <a
-                            href={member.socials.linkedin}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="brutalist-social-link"
-                        >
-                            <Linkedin size={20} />
-                            <span>LinkedIn</span>
-                        </a>
+                        {member.socials?.linkedin && (
+                            <a
+                                href={member.socials.linkedin}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="brutalist-social-link"
+                            >
+                                <Linkedin size={20} />
+                                <span>LinkedIn</span>
+                            </a>
+                        )}
                     </div>
                 </div>
             </div>
@@ -266,15 +297,18 @@ const SectionHeader = ({ title }) => (
 );
 
 const BoardMembers = () => {
-    const administrativeBoard = boardMembers.slice(0, 3);
-    const secretaries = boardMembers.slice(3, 4);
-    const coreCommittee = boardMembers.slice(4, 6);
-    const technicalHeads = boardMembers.slice(6, 9);
-    const socialMediaHeads = boardMembers.slice(9, 11);
-    const creativeHeads = boardMembers.slice(11, 14);
-    const editorialHeads = boardMembers.slice(14, 16);
-    const studentReps = boardMembers.slice(16, 18);
-    const membershipSponsorship = boardMembers.slice(18);
+    const chairs = boardMembers.slice(0, 2);
+    const secretaries = boardMembers.slice(2, 4);
+    const treasurers = boardMembers.slice(4, 6);
+
+    const technicalHeads = excomMembers.slice(0, 3);
+    const marketingHeads = excomMembers.slice(3, 5);
+    const sponsorshipHeads = excomMembers.slice(5, 7);
+    const creativeHeads = excomMembers.slice(7, 9);
+    const socialMediaHeads = excomMembers.slice(9, 11);
+    const contentHeads = excomMembers.slice(11, 13);
+    const photographyHeads = excomMembers.slice(13, 14);
+    const administrativeOfficers = excomMembers.slice(14, 16);
 
     return (
         <div className="brutalist-page">
@@ -560,7 +594,7 @@ const BoardMembers = () => {
 
                 <SectionHeader title="The Chairs" />
                 <div className="brutalist-grid">
-                    {administrativeBoard.map(member => <MemberCard key={member.id} member={member} />)}
+                    {chairs.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
                 <SectionHeader title="Secretaries" />
@@ -570,7 +604,7 @@ const BoardMembers = () => {
 
                 <SectionHeader title="Treasurers" />
                 <div className="brutalist-grid">
-                    {coreCommittee.map(member => <MemberCard key={member.id} member={member} />)}
+                    {treasurers.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
                 <SectionHeader title="Technical" />
@@ -578,9 +612,14 @@ const BoardMembers = () => {
                     {technicalHeads.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
-                <SectionHeader title="Social Media" />
+                <SectionHeader title="Marketing" />
                 <div className="brutalist-grid">
-                    {socialMediaHeads.map(member => <MemberCard key={member.id} member={member} />)}
+                    {marketingHeads.map(member => <MemberCard key={member.id} member={member} />)}
+                </div>
+
+                <SectionHeader title="Sponsorship" />
+                <div className="brutalist-grid">
+                    {sponsorshipHeads.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
                 <SectionHeader title="Creative" />
@@ -588,19 +627,24 @@ const BoardMembers = () => {
                     {creativeHeads.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
-                <SectionHeader title="Editorial" />
+                <SectionHeader title="Social Media" />
                 <div className="brutalist-grid">
-                    {editorialHeads.map(member => <MemberCard key={member.id} member={member} />)}
+                    {socialMediaHeads.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
-                <SectionHeader title="SB Representatives" />
+                <SectionHeader title="Content" />
                 <div className="brutalist-grid">
-                    {studentReps.map(member => <MemberCard key={member.id} member={member} />)}
+                    {contentHeads.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
 
-                <SectionHeader title="Growth" />
+                <SectionHeader title="Photography & Visual" />
                 <div className="brutalist-grid">
-                    {membershipSponsorship.map(member => <MemberCard key={member.id} member={member} />)}
+                    {photographyHeads.map(member => <MemberCard key={member.id} member={member} />)}
+                </div>
+
+                <SectionHeader title="Administrative" />
+                <div className="brutalist-grid">
+                    {administrativeOfficers.map(member => <MemberCard key={member.id} member={member} />)}
                 </div>
             </div>
 

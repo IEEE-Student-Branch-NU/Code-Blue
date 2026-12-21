@@ -28,7 +28,8 @@ const subChapterCards = [
         title: "IEEE Computer Society (CS)",
         logo: "/ieee-cs-logo.webp",
         content: "Focuses on advancing computer science and technology through global collaboration, technical excellence, and professional standards.",
-        variant: "cs"
+        variant: "cs",
+        link: "https://ieee-computer-nirma.github.io/"
     },
     {
         title: "IEEE Special Interest Group on Humanitarian Technology (SIGHT)",
