@@ -42,7 +42,8 @@ const subChapterCards = [
         title: "IEEE Signal Processing Society (SPS)",
         logo: "/ieee-sps-logo.webp",
         content: "Advances state-of-the-art signal processing technologies that power modern communication, healthcare, and autonomous systems.",
-        variant: "sps"
+        variant: "sps",
+        link: "https://ieee-sps-nirma.vercel.app/"
     },
     {
         title: "IEEE Intelligent Transportation Systems Society (ITSS)",
