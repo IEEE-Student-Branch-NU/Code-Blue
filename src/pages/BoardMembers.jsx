@@ -9,6 +9,7 @@ const boardMembers = [
         name: "Tanay Vora",
         role: "Chairperson",
         image: "/Board/Tanay Vora.webp",
+        imagePosition: "center",
         description: "Leading the core executive committee with a focus on strategic growth and innovation.",
         socials: {
             linkedin: "https://www.linkedin.com/in/tanay-vora-04543a288"
@@ -19,6 +20,7 @@ const boardMembers = [
         name: "Srishti Asrani",
         role: "Vice Chairperson",
         image: "/Board/Srishti Asrani.webp",
+        imagePosition: "center",
         description: "Assisting the Chairperson in strategic operations and organizational development.",
         socials: {
             linkedin: "https://www.linkedin.com/in/srishti-asrani-75aab1375"
@@ -49,6 +51,7 @@ const boardMembers = [
         name: "Nakshi Shah",
         role: "Treasurer",
         image: "/Board/Nakshi Shah.webp",
+        imagePosition: "center",
         description: "Managing financial records and ensuring fiscal accountability for the organization.",
         socials: {
             linkedin: "https://www.linkedin.com/in/nakshi-shah"
@@ -59,6 +62,7 @@ const boardMembers = [
         name: "Manas Rakholia",
         role: "Joint Treasurer",
         image: "/Board/Manas Rakholia.webp",
+        imagePosition: "center",
         description: "Assisting the Treasurer in financial planning and budget management.",
         socials: {
             linkedin: "https://www.linkedin.com/in/manasrakholia7/"
@@ -72,6 +76,7 @@ const excomMembers = [
         name: "Vansh Shah",
         role: "Technical Head",
         image: "/Board/Vansh Shah.webp",
+        imagePosition: "center",
         description: "Leading the technical strategy and overseeing the development of core infrastructure.",
         socials: {
             linkedin: "https://www.linkedin.com/in/vanshshah37/"
@@ -82,6 +87,7 @@ const excomMembers = [
         name: "Khushi Ahir",
         role: "Technical Head",
         image: "/Board/Khushi Ahir.webp",
+        imagePosition: "center",
         description: "Driving technical workshops, engineering initiatives, and project excellence.",
         socials: {
             linkedin: "https://www.linkedin.com/in/khushi-a-a7473a376"
@@ -122,6 +128,7 @@ const excomMembers = [
         name: "Tirth Desai",
         role: "Sponsorship Head",
         image: "/Board/Tirth Desai.webp",
+        imagePosition: "center",
         description: "Building industry partnerships and securing sponsorships for flagship events.",
         socials: {
             linkedin: "https://www.linkedin.com/in/tirth-desai-2560273aa"
@@ -132,6 +139,7 @@ const excomMembers = [
         name: "Dhyey Garala",
         role: "Sponsorship Head",
         image: "/Board/Dhyey Garala.webp",
+        imagePosition: "center",
         description: "Coordinating corporate collaborations and managing sponsorship workflows.",
         socials: {
             linkedin: "https://www.linkedin.com/in/dhyey-garala-112404323"
@@ -142,6 +150,7 @@ const excomMembers = [
         name: "Jinal Patel",
         role: "Creative Head",
         image: "/Board/Jinal Patel.webp",
+        imagePosition: "center",
         description: "Shaping the visual identity and driving creative excellence across all platforms.",
         socials: {
             linkedin: "https://www.linkedin.com/in/jinal-patel-8b63783b8"
@@ -152,6 +161,7 @@ const excomMembers = [
         name: "Kavya Patel",
         role: "Creative Head",
         image: "/Board/Kavya Patel.webp",
+        imagePosition: "center",
         description: "Leading design innovation and ensuring brand consistency in every visual asset.",
         socials: {
             linkedin: "https://www.linkedin.com/in/kavya-patel-97a218438"
@@ -162,6 +172,7 @@ const excomMembers = [
         name: "Som Patel",
         role: "Social Media Head",
         image: "/Board/Som Patel.webp",
+        imagePosition: "center",
         description: "Leading social media strategy and enhancing the organization's digital presence.",
         socials: {
             linkedin: "https://www.linkedin.com/in/som-patel-9039383a6"
@@ -172,6 +183,7 @@ const excomMembers = [
         name: "Pal Shikariya",
         role: "Social Media Head",
         image: "/Board/Pal Shikariya.webp",
+        imagePosition: "center",
         description: "Coordinating social media campaigns and engaging with our student community.",
         socials: {
             linkedin: "https://www.linkedin.com/in/pal-shikariya-7620bb2b5"
@@ -182,6 +194,7 @@ const excomMembers = [
         name: "Priyal Goel",
         role: "Content Head",
         image: "/Board/Priyal Goel.webp",
+        imagePosition: "center",
         description: "Overseeing content strategy and ensuring editorial clarity across publications.",
         socials: {
             linkedin: "https://www.linkedin.com/in/priyal-goel-4956a2327"
@@ -202,6 +215,7 @@ const excomMembers = [
         name: "Tarsh Mehta",
         role: "Photography & Visual Head",
         image: "/Board/Tarsh Mehta.webp",
+        imagePosition: "center",
         description: "Capturing key moments and leading visual storytelling across all branch events.",
         socials: {
             linkedin: "https://www.linkedin.com/in/tarsh-mehta-9b92a8314"
@@ -222,6 +236,7 @@ const excomMembers = [
         name: "Dhruvi Thakkar",
         role: "IEEE SB Officer",
         image: "/Board/Dhruvi Thakkar.webp",
+        imagePosition: "center",
         description: "Supporting IEEE Student Branch governance, compliance, and member coordination.",
         socials: {
             linkedin: "https://www.linkedin.com/in/dhruvi-thakkar-522220316"
@@ -245,6 +260,7 @@ const MemberCard = ({ member }) => {
                             src={member.image}
                             alt={member.name}
                             className="brutalist-img"
+                            style={member.imagePosition ? { objectPosition: member.imagePosition } : undefined}
                         />
                     ) : (
                         <div className="w-full h-full flex items-center justify-center bg-[#111] text-[#5eb8ff] text-5xl font-black tracking-tighter select-none">
@@ -322,14 +338,14 @@ const BoardMembers = () => {
                 }
 
                 .brutalist-container {
-                    padding: clamp(6rem, 8rem, 8rem) 4vw 0 4vw;
+                    padding: clamp(5rem, 6rem, 6rem) 4vw 0 4vw;
                     position: relative;
                     z-index: 10;
                 }
 
                 .brutalist-hero {
                     width: 100%;
-                    margin: 0 0 8rem 0;
+                    margin: 0 0 5rem 0;
                     text-align: left;
                 }
 
@@ -379,7 +395,7 @@ const BoardMembers = () => {
 
                 .brutalist-section-header {
                     max-width: 1200px;
-                    margin: 0 auto 4rem auto;
+                    margin: 0 auto 2.5rem auto;
                     display: flex;
                     align-items: center;
                     gap: 2rem;
@@ -402,10 +418,10 @@ const BoardMembers = () => {
 
                 .brutalist-grid {
                     max-width: 1200px;
-                    margin: 0 auto 6rem auto;
+                    margin: 0 auto 4.5rem auto;
                     display: grid;
                     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-                    gap: 3rem;
+                    gap: 2.5rem;
                     justify-content: center;
                     justify-items: center;
                 }
@@ -434,7 +450,7 @@ const BoardMembers = () => {
 
                 .brutalist-img-container {
                     position: relative;
-                    height: 400px;
+                    height: 380px;
                     overflow: hidden;
                     border-bottom: 2px solid #222;
                     background: #111;
@@ -444,6 +460,7 @@ const BoardMembers = () => {
                     width: 100%;
                     height: 100%;
                     object-fit: cover;
+                    object-position: top center;
                     filter: grayscale(100%) contrast(1.1);
                     transition: all 0.4s ease;
                 }
@@ -454,18 +471,18 @@ const BoardMembers = () => {
                 }
 
                 .brutalist-content {
-                    padding: 2rem;
+                    padding: 1.15rem 1.4rem;
                     display: flex;
                     flex-direction: column;
-                    gap: 1.5rem;
+                    gap: 0.75rem;
                 }
 
                 .brutalist-name {
-                    font-size: 2rem;
+                    font-size: 1.75rem;
                     font-weight: 900;
                     text-transform: uppercase;
-                    line-height: 1.1;
-                    margin-bottom: 0.5rem;
+                    line-height: 1.05;
+                    margin-bottom: 0.35rem;
                     display: flex;
                     flex-direction: column;
                 }
@@ -479,7 +496,7 @@ const BoardMembers = () => {
                 }
 
                 .brutalist-role-container {
-                    height: 2.4rem; /* Standardizing for 2 lines */
+                    min-height: 1.4rem;
                     display: flex;
                     align-items: flex-start;
                     overflow: hidden;
@@ -495,7 +512,7 @@ const BoardMembers = () => {
                 }
 
                 .brutalist-desc-container {
-                    height: 4.5rem; /* Standardizing for 3 lines */
+                    max-height: 4.2rem;
                     overflow: hidden;
                 }
 
@@ -517,13 +534,13 @@ const BoardMembers = () => {
                 .brutalist-social-link {
                     display: inline-flex;
                     align-items: center;
-                    gap: 1.25rem;
-                    padding: 0.8rem 1.2rem;
+                    gap: 0.9rem;
+                    padding: 0.55rem 1rem;
                     background: #111;
                     border: 2px solid #fff;
                     box-shadow: 4px 4px 0px #5eb8ff;
                     color: #fff;
-                    font-size: 1rem;
+                    font-size: 0.9rem;
                     font-weight: 700;
                     text-decoration: none;
                     text-transform: uppercase;

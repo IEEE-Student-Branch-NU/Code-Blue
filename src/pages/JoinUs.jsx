@@ -189,14 +189,14 @@ const JoinUs = () => {
 
     const mdos = [
         {
-            name: "Lakshya Jain",
-            image: "/Board/Lakshya Jain.webp",
-            linkedin: "https://www.linkedin.com/in/lakshya-jain-402473369",
+            name: "Devanshi Panchal",
+            image: "/Board/Devanshi Panchal.webp",
+            linkedin: "https://www.linkedin.com/in/devanshi-panchal-88251a207/",
         },
         {
-            name: "Malhar S Ugrejeeya",
-            image: "/Board/Malhar S Ugrejeeya.webp",
-            linkedin: "https://www.linkedin.com/in/malhar-ugrejeeya-b17b00279",
+            name: "Kavya Gohil",
+            image: "/Board/Kavya Gohil.webp",
+            linkedin: "https://www.linkedin.com/in/kavya-gohil-00b93138b",
         },
     ];
 
@@ -347,7 +347,7 @@ const JoinUs = () => {
                             lineHeight: 0.95,
                             margin: 0,
                         }}>
-                            Contact Our <span style={{ color: '#5eb8ff' }}>MDOs</span>
+                            Contact Our <span style={{ color: '#5eb8ff' }}>Marketing Heads</span>
                         </h2>
                         <p style={{
                             fontSize: 'clamp(1rem, 1.5vw, 1.2rem)',
@@ -356,7 +356,7 @@ const JoinUs = () => {
                             lineHeight: 1.6,
                             fontWeight: 500,
                         }}>
-                            Reach out to our Membership Development Officers for exclusive benefits, guidance, and support.
+                            Reach out to our Marketing Heads for exclusive benefits, guidance, and support.
                         </p>
                     </div>
 
@@ -432,7 +432,7 @@ const JoinUs = () => {
                                         textTransform: 'uppercase',
                                         marginTop: '4px',
                                     }}>
-                                        Membership Development Officer
+                                        Marketing Head
                                     </div>
                                 </div>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem', flexShrink: 0 }}>
