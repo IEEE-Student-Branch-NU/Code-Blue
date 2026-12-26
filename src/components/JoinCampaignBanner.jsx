@@ -17,8 +17,6 @@ const JoinCampaignBanner = () => {
     return (
         <section className="join-banner" aria-labelledby="join-banner-title">
             <div className="join-banner__text">
-                <p className="join-banner__tag">/// Applications Open</p>
-
                 <h2 className="join-banner__title" id="join-banner-title">
                     Apply to the <span>Nirma branch</span>
                 </h2>

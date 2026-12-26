@@ -599,7 +599,6 @@ const BoardMembers = () => {
 
             <div className="brutalist-container relative z-10">
                 <div className="brutalist-hero">
-                    <span className="brutalist-hero-tag">/// MANAGEMENT BOARD</span>
                     <h1 className="brutalist-hero-title">
                         The <span className="accent">Board</span> <br />
                         <span className="stagger">Members</span>

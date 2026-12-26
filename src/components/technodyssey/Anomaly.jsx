@@ -270,27 +270,39 @@ const Anomaly = ({ onFormed }) => {
         }
         raf = requestAnimationFrame(frame)
 
-        /* A hidden tab should not be marching photons. */
-        const onVisibility = () => {
-            if (document.hidden) {
-                running = false
-                cancelAnimationFrame(raf)
-            } else if (!running) {
+        /* A hidden tab or scrolled-past canvas should not be marching photons. */
+        let inView = true
+        const syncRunning = () => {
+            const shouldRun = !document.hidden && inView
+            if (shouldRun && !running) {
                 running = true
                 clock.getDelta()
                 raf = requestAnimationFrame(frame)
+            } else if (!shouldRun && running) {
+                running = false
+                cancelAnimationFrame(raf)
             }
         }
-        document.addEventListener('visibilitychange', onVisibility)
+
+        const observer = typeof IntersectionObserver !== 'undefined'
+            ? new IntersectionObserver(([entry]) => {
+                inView = entry.isIntersecting
+                syncRunning()
+            }, { threshold: 0 })
+            : null
+        observer?.observe(host)
+
+        document.addEventListener('visibilitychange', syncRunning)
 
         return () => {
             running = false
             cancelAnimationFrame(raf)
+            observer?.disconnect()
             tl?.kill()
             window.removeEventListener('resize', resize)
             window.removeEventListener('pointermove', onMove)
             window.removeEventListener(PULSE_EVENT, onPulse)
-            document.removeEventListener('visibilitychange', onVisibility)
+            document.removeEventListener('visibilitychange', syncRunning)
             composer.dispose()
             quad.geometry.dispose()
             material.dispose()
