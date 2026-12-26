@@ -28,7 +28,8 @@ const subChapterCards = [
         title: "IEEE Computer Society (CS)",
         logo: "/ieee-cs-logo.webp",
         content: "Focuses on advancing computer science and technology through global collaboration, technical excellence, and professional standards.",
-        variant: "cs"
+        variant: "cs",
+        link: "https://ieee-computer-nirma.github.io/"
     },
     {
         title: "IEEE Special Interest Group on Humanitarian Technology (SIGHT)",
@@ -41,7 +42,8 @@ const subChapterCards = [
         title: "IEEE Signal Processing Society (SPS)",
         logo: "/ieee-sps-logo.webp",
         content: "Advances state-of-the-art signal processing technologies that power modern communication, healthcare, and autonomous systems.",
-        variant: "sps"
+        variant: "sps",
+        link: "https://ieee-sps-nirma.vercel.app/"
     },
     {
         title: "IEEE Intelligent Transportation Systems Society (ITSS)",

@@ -22,106 +22,115 @@ const objectivesData = [
     {
         id: "01",
         title: "EVENT MANAGEMENT",
-        desc: "Mastering the art of execution. We organize high-impact technical activities, workshops, and seminars, teaching students the logistics of leadership.",
-        icon: "📅"
+        desc: "Mastering execution through high-impact technical workshops, seminars, and flagship fests that teach real-world leadership.",
+        tags: ["Workshops", "Hackathons", "Flagship Fests"]
     },
     {
         id: "02",
         title: "TECHNICAL SHOWCASE",
-        desc: "A premier platform for innovation. From presenting research papers to demonstrating cutting-edge prototypes, we turn ideas into tangible reality.",
-        icon: "🚀"
+        desc: "A launchpad for builders—turning student research papers and hardware/software prototypes into tangible demos.",
+        tags: ["Prototypes", "Research", "Live Demos"]
     },
     {
         id: "03",
         title: "LEADERSHIP LAB",
-        desc: "Forging the leaders of tomorrow. We don't just assign roles; we cultivate the essential qualities needed to lead teams and drive initiatives in the industry.",
-        icon: "⚡"
+        desc: "Forging tomorrow’s tech leads by giving students real ownership of teams, budgets, and branch-wide initiatives.",
+        tags: ["Ownership", "Mentorship", "Execution"]
     },
     {
         id: "04",
         title: "COLLABORATION",
-        desc: "The power of 'We'. Fostering a culture where teamwork, communication, and mutual growth are the bedrock of every project we undertake.",
-        icon: "🤝"
+        desc: "Fostering a culture across IEEE societies where teamwork, peer learning, and shared growth power every project.",
+        tags: ["Cross-Society", "Peer Learning", "Community"]
     }
 ];
 
-const ObjectiveStrip = ({ obj, index, hovered, setHovered }) => {
-    const isOpen = hovered === index;
+const ObjectivesBlueprint = () => {
+    const [activeIndex, setActiveIndex] = useState(0);
+    const activeObj = objectivesData[activeIndex];
 
     return (
-        <motion.div
-            className="border-t border-white/20 relative overflow-hidden cursor-pointer"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: index * 0.1 }}
-            onClick={() => setHovered(isOpen ? null : index)}
-        >
-            {/* Row header */}
-            <div className="relative z-10 flex items-center justify-between"
-                style={{ padding: 'clamp(1rem, 3vw, 2rem) 0' }}
-            >
-                <div className="flex items-center gap-4 md:gap-8 min-w-0">
-                    <span className="text-sm md:text-lg font-mono text-brand-blue flex-shrink-0" style={{ minWidth: '2rem' }}>
-                        {obj.id}
-                    </span>
-                    <h3 className={`text-xl sm:text-3xl md:text-5xl font-black uppercase tracking-tighter transition-colors duration-300 ${isOpen ? 'text-brand-blue' : 'text-white'}`}
-                        style={{ lineHeight: 1.1 }}
-                    >
-                        {obj.title}
-                    </h3>
-                </div>
-
-                {/* Plus/Minus toggle */}
-                <div className="flex-shrink-0 ml-4" style={{
-                    transition: 'transform 0.3s ease',
-                    transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                }}>
-                    {isOpen
-                        ? <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5eb8ff" strokeWidth="2.5"><path d="M5 12h14" /></svg>
-                        : <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5"><path d="M12 5v14M5 12h14" /></svg>
-                    }
-                </div>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            {/* Left: Interactive Index Rows */}
+            <div className="lg:col-span-5 flex flex-col border-b border-white/20">
+                {objectivesData.map((obj, index) => {
+                    const isActive = activeIndex === index;
+                    return (
+                        <button
+                            key={obj.id}
+                            type="button"
+                            onMouseEnter={() => setActiveIndex(index)}
+                            onClick={() => setActiveIndex(index)}
+                            className={`w-full text-left flex items-center justify-between gap-4 px-4 py-5 md:py-6 border-t border-white/20 border-l-[3px] transition-all duration-200 cursor-pointer ${
+                                isActive
+                                    ? 'bg-[#5eb8ff]/10 border-l-[#5eb8ff]'
+                                    : 'bg-transparent border-l-transparent hover:bg-white/[0.03]'
+                            }`}
+                        >
+                            <span className="flex items-center gap-4 md:gap-5 min-w-0">
+                                <span className="font-mono text-sm md:text-base text-brand-blue flex-shrink-0">
+                                    {obj.id}
+                                </span>
+                                <span className={`text-lg sm:text-2xl font-black uppercase tracking-tight transition-colors duration-200 ${
+                                    isActive ? 'text-brand-blue' : 'text-white'
+                                }`}>
+                                    {obj.title}
+                                </span>
+                            </span>
+                            <span className="font-mono text-xs uppercase tracking-widest text-brand-blue flex-shrink-0">
+                                {isActive ? 'ACTIVE →' : 'VIEW'}
+                            </span>
+                        </button>
+                    );
+                })}
             </div>
 
-            {/* Expandable description */}
-            <AnimatePresence mode="wait">
-                {isOpen && (
+            {/* Right: Pinned Brutalist Detail Stage */}
+            <div className="lg:col-span-7 relative bg-[#111] border-2 border-white shadow-[10px_10px_0px_#5eb8ff] p-7 sm:p-10 flex flex-col justify-between min-h-[290px] overflow-hidden">
+                <div className="absolute right-5 -top-3 text-[6.5rem] sm:text-[8rem] font-black text-[#5eb8ff]/[0.08] leading-none pointer-events-none select-none">
+                    {activeObj.id}
+                </div>
+
+                <AnimatePresence mode="wait">
                     <motion.div
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{
-                            opacity: 1,
-                            height: 'auto',
-                            transition: {
-                                height: { duration: 0.4, ease: [0.04, 0.62, 0.23, 0.98] },
-                                opacity: { duration: 0.25, delay: 0.05 }
-                            }
-                        }}
-                        exit={{
-                            opacity: 0,
-                            height: 0,
-                            transition: {
-                                height: { duration: 0.3, ease: [0.04, 0.62, 0.23, 0.98] },
-                                opacity: { duration: 0.2 }
-                            }
-                        }}
-                        className="overflow-hidden"
+                        key={activeObj.id}
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: -10 }}
+                        transition={{ duration: 0.2 }}
+                        className="relative z-10 flex flex-col justify-between h-full gap-8"
                     >
-                        <div style={{ paddingLeft: 'clamp(2.5rem, 5vw, 4.5rem)', paddingBottom: 'clamp(1rem, 2vw, 1.5rem)', paddingRight: '1rem' }}>
-                            <p className="text-gray-400 font-medium leading-relaxed" style={{ fontSize: 'clamp(0.9rem, 1.3vw, 1.1rem)', maxWidth: '600px' }}>
-                                {obj.desc}
+                        <div>
+                            <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-blue mb-2">
+                                OBJECTIVE {activeObj.id}
+                            </p>
+                            <h3 className="text-2xl sm:text-4xl font-black uppercase tracking-tight text-white mb-4">
+                                {activeObj.title}
+                            </h3>
+                            <p className="text-gray-300 text-base sm:text-lg leading-relaxed max-w-xl">
+                                {activeObj.desc}
                             </p>
                         </div>
+
+                        <div className="flex flex-wrap gap-2">
+                            {activeObj.tags.map((tag) => (
+                                <span
+                                    key={tag}
+                                    className="font-mono text-xs uppercase tracking-wider px-3 py-1.5 border border-[#5eb8ff]/45 bg-[#5eb8ff]/10 text-brand-blue"
+                                >
+                                    {tag}
+                                </span>
+                            ))}
+                        </div>
                     </motion.div>
-                )}
-            </AnimatePresence>
-        </motion.div>
-    )
-}
+                </AnimatePresence>
+            </div>
+        </div>
+    );
+};
 
 const About = () => {
     const containerRef = useRef(null);
-    const [hoveredObjective, setHoveredObjective] = useState(null);
 
     const { scrollYProgress } = useScroll({
         target: containerRef,
@@ -172,7 +181,7 @@ const About = () => {
                         </div>
                         <div className="grid grid-cols-2 gap-2 md:gap-12 text-right w-fit ml-auto md:w-auto">
                             <div>
-                                <h3 className="text-3xl md:text-4xl font-black text-white">24<span className="text-brand-blue/80">+</span></h3>
+                                <h3 className="text-3xl md:text-4xl font-black text-white">{new Date().getFullYear() - 2000}<span className="text-brand-blue/80">+</span></h3>
                                 <p className="text-xs font-mono text-gray-500 uppercase">Years</p>
                             </div>
                             <div>
@@ -189,22 +198,9 @@ const About = () => {
                         <h2 className="text-5xl md:text-8xl font-black text-white leading-none">
                             OUR <br /> <span className="blue-text">OBJECTIVES</span>
                         </h2>
-                        <div className="text-left md:text-right">
-                            <p className="text-brand-blue font-mono text-xs sm:text-sm tracking-widest">/// CORE PRINCIPLES</p>
-                        </div>
                     </div>
 
-                    <div className="border-b border-white/20">
-                        {objectivesData.map((obj, index) => (
-                            <ObjectiveStrip
-                                key={obj.id}
-                                obj={obj}
-                                index={index}
-                                hovered={hoveredObjective}
-                                setHovered={setHoveredObjective}
-                            />
-                        ))}
-                    </div>
+                    <ObjectivesBlueprint />
                 </div>
 
                 {/* FACULTY SECTION */}

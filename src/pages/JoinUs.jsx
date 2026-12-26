@@ -167,7 +167,7 @@ const JoinUs = () => {
     }, []);
 
     const benefits = [
-        { title: 'Global Network', desc: 'Connect with over 400,000 members in more than 160 countries.', icon: Globe },
+        { title: 'Global Network', desc: 'Connect with over 530,000 members in more than 160 countries.', icon: Globe },
         { title: 'Technical Resources', desc: 'Get access to industry-leading journals, conferences, and digital libraries.', icon: Book },
         { title: 'Career Growth', desc: 'Exclusive access to job boards, mentoring, and professional certifications.', icon: Briefcase },
         { title: 'Community', desc: 'Participate in local chapter activities, workshops, and hackathons.', icon: Users }
@@ -189,14 +189,14 @@ const JoinUs = () => {
 
     const mdos = [
         {
-            name: "Lakshya Jain",
-            image: "/Board/Lakshya Jain.webp",
-            linkedin: "https://www.linkedin.com/in/lakshya-jain-402473369",
+            name: "Devanshi Panchal",
+            image: "/Board/Devanshi Panchal.webp",
+            linkedin: "https://www.linkedin.com/in/devanshi-panchal-88251a207/",
         },
         {
-            name: "Malhar S Ugrejeeya",
-            image: "/Board/Malhar S Ugrejeeya.webp",
-            linkedin: "https://www.linkedin.com/in/malhar-ugrejeeya-b17b00279",
+            name: "Kavya Gohil",
+            image: "/Board/Kavya Gohil.webp",
+            linkedin: "https://www.linkedin.com/in/kavya-gohil-00b93138b",
         },
     ];
 
@@ -242,9 +242,8 @@ const JoinUs = () => {
                         </div>
 
                         <div className="text-left lg:text-right reveal-text w-full lg:w-auto mt-8 lg:mt-0">
-                            <p className="text-brand-blue font-mono text-xs sm:text-sm tracking-[0.3em] sm:tracking-[0.5em] uppercase">/// CORE NETWORK</p>
                             <div className="mt-4 flex flex-col items-start lg:items-end gap-2">
-                                <span className="text-4xl font-black italic">400K+</span>
+                                <span className="text-4xl font-black italic">530K+</span>
                                 <span className="text-xs font-mono text-gray-400">GLOBAL MEMBERS</span>
                             </div>
                         </div>
@@ -260,9 +259,6 @@ const JoinUs = () => {
                         <h2 className="text-5xl md:text-7xl font-black text-white leading-none uppercase">
                             Why <br /> <span className="blue-text">Join?</span>
                         </h2>
-                        <div className="text-left md:text-right">
-                            <p className="text-brand-blue font-mono text-xs sm:text-sm tracking-widest">/// PERKS OF MEMBERSHIP</p>
-                        </div>
                     </div>
 
                     <div className="benefits-grid grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 pr-2 md:pr-0">
@@ -293,7 +289,6 @@ const JoinUs = () => {
                         <h2 className="text-5xl md:text-7xl font-black text-white leading-none uppercase">
                             Your <br /> <span className="blue-text">Journey</span>
                         </h2>
-                        <p className="text-brand-blue max-w-md font-mono text-xs sm:text-sm uppercase">/// FOUR STEPS TO SUCCESS</p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pr-2 md:pr-0">
@@ -332,13 +327,6 @@ const JoinUs = () => {
                         gap: '1rem',
                         marginBottom: 'clamp(2rem, 4vw, 3rem)',
                     }}>
-                        <p style={{
-                            fontFamily: "'Space Mono', monospace",
-                            fontSize: '0.8rem',
-                            color: '#5eb8ff',
-                            letterSpacing: '0.4em',
-                            textTransform: 'uppercase',
-                        }}>/// Need Guidance?</p>
                         <h2 style={{
                             fontSize: 'clamp(2.5rem, 6vw, 5rem)',
                             fontWeight: 900,
@@ -347,7 +335,7 @@ const JoinUs = () => {
                             lineHeight: 0.95,
                             margin: 0,
                         }}>
-                            Contact Our <span style={{ color: '#5eb8ff' }}>MDOs</span>
+                            Contact Our <span style={{ color: '#5eb8ff' }}>Marketing Heads</span>
                         </h2>
                         <p style={{
                             fontSize: 'clamp(1rem, 1.5vw, 1.2rem)',
@@ -356,7 +344,7 @@ const JoinUs = () => {
                             lineHeight: 1.6,
                             fontWeight: 500,
                         }}>
-                            Reach out to our Membership Development Officers for exclusive benefits, guidance, and support.
+                            Reach out to our Marketing Heads for exclusive benefits, guidance, and support.
                         </p>
                     </div>
 
@@ -432,7 +420,7 @@ const JoinUs = () => {
                                         textTransform: 'uppercase',
                                         marginTop: '4px',
                                     }}>
-                                        Membership Development Officer
+                                        Marketing Head
                                     </div>
                                 </div>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem', flexShrink: 0 }}>
@@ -465,14 +453,6 @@ const JoinUs = () => {
                         }}>
                             FAQ<span style={{ color: '#5eb8ff' }}>s</span>
                         </h2>
-                        <p style={{
-                            fontFamily: "'Space Mono', monospace",
-                            fontSize: '0.8rem',
-                            color: '#5eb8ff',
-                            letterSpacing: '0.4em',
-                            textTransform: 'uppercase',
-                            marginTop: '1rem',
-                        }}>/// COMMONLY ASKED QUESTIONS</p>
                     </div>
 
                     <div style={{ borderBottom: '2px solid rgba(255,255,255,0.1)' }}>

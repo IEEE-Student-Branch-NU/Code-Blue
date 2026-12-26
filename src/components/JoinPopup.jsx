@@ -185,8 +185,6 @@ const JoinPopup = ({ holdForHero = false }) => {
                 <X size={16} />
             </button>
 
-            <p className="join-popup__tag" data-stagger>/// Applications Open</p>
-
             <h3 className="join-popup__title" data-stagger>
                 Join <span>IEEE SBNU</span>
             </h3>
@@ -207,7 +205,7 @@ const JoinPopup = ({ holdForHero = false }) => {
             </svg>
 
             <p className="join-popup__body" data-stagger>
-                Workshops, technical projects, and a global network of 400,000
+                Workshops, technical projects, and a global network of 530,000
                 engineers — through the student branch at Nirma.
             </p>
 

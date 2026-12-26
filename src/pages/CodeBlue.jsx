@@ -502,7 +502,7 @@ function CodeBlueContent() {
             SYSTEM STATUS: OPTIMAL
           </div>
           <div className="cb-hud-text cb-hud-coords">
-            30.7333° N, 76.7794° E
+            23.1285° N, 72.5450° E
           </div>
         </div>
 
@@ -646,12 +646,9 @@ function CodeBlueContent() {
                         "transform 0.5s cubic-bezier(0.25, 1, 0.5, 1)",
                     }}
                   />
-                  <div className="cb-head-tag">TECHNICAL HEAD</div>
                 </div>
                 <div className="cb-card-info">
                   <div className="cb-card-name">{leader.name}</div>
-                  <div className="cb-card-role">{leader.role}</div>{" "}
-                  {/* Removed TextScramble */}
                   {/* BIO TITLE */}
                   <div
                     className="cb-bio-title"
@@ -728,12 +725,9 @@ function CodeBlueContent() {
                 <div className="cb-card-border-glow" />
                 <div className="cb-card-photo">
                   <img src={member.image} alt={member.name} loading="lazy" />
-                  <div className="cb-member-tag">TECHNICAL ASSOCIATE</div>
                 </div>
                 <div className="cb-card-info">
                   <div className="cb-card-name">{member.name}</div>
-                  <div className="cb-card-role">{member.role}</div>{" "}
-                  {/* Removed TextScramble */}
                   {/* BIO TITLE */}
                   <div
                     className="cb-bio-title"
